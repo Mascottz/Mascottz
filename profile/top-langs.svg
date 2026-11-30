@@ -106,17 +106,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="45.26"
-          height="8"
-          fill="#3178c6"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="45.26"
-          y="0"
-          width="44.13"
+          width="46.09"
           height="8"
           fill="#f1e05a"
         />
@@ -124,9 +114,19 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="89.39"
+          x="46.09"
           y="0"
-          width="30.1"
+          width="44.83"
+          height="8"
+          fill="#3178c6"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="90.92"
+          y="0"
+          width="29.82"
           height="8"
           fill="#00ADD8"
         />
@@ -134,9 +134,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="119.49000000000001"
+          x="120.74000000000001"
           y="0"
-          width="29.39"
+          width="29.11"
           height="8"
           fill="#60B5CC"
         />
@@ -144,9 +144,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="148.88"
+          x="149.85000000000002"
           y="0"
-          width="29.2"
+          width="28.93"
           height="8"
           fill="#663399"
         />
@@ -154,9 +154,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="178.07999999999998"
+          x="178.78000000000003"
           y="0"
-          width="25.85"
+          width="25.6"
           height="8"
           fill="#e34c26"
         />
@@ -164,9 +164,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="203.92999999999998"
+          x="204.38000000000002"
           y="0"
-          width="15.02"
+          width="14.87"
           height="8"
           fill="#3572A5"
         />
@@ -174,9 +174,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="218.95"
+          x="219.25000000000003"
           y="0"
-          width="14.19"
+          width="14.05"
           height="8"
           fill="#dea584"
         />
@@ -184,9 +184,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="233.14"
+          x="233.30000000000004"
           y="0"
-          width="19.11"
+          width="19.03"
           height="8"
           fill="#ec915c"
         />
@@ -194,9 +194,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="242.25"
+          x="242.33000000000004"
           y="0"
-          width="17.75"
+          width="17.67"
           height="8"
           fill="#6e4a7e"
         />
@@ -205,72 +205,72 @@
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" opacity="1">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
+      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 18.10%
+        JavaScript 18.43%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" opacity="1">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 17.65%
+        TypeScript 17.93%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" opacity="1">
       <circle cx="5" cy="6" r="5" fill="#00ADD8" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Go 12.04%
+        Go 11.93%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" opacity="1">
       <circle cx="5" cy="6" r="5" fill="#60B5CC" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Elm 11.76%
+        Elm 11.65%
       </text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" opacity="1">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 11.68%
+        CSS 11.57%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" opacity="1">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 10.34%
+        HTML 10.24%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" opacity="1">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 6.01%
+        Python 5.95%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" opacity="1">
       <circle cx="5" cy="6" r="5" fill="#dea584" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust 5.68%
+        Rust 5.62%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" opacity="1">
       <circle cx="5" cy="6" r="5" fill="#ec915c" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Zig 3.65%
+        Zig 3.61%
       </text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" opacity="1">
       <circle cx="5" cy="6" r="5" fill="#6e4a7e" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Elixir 3.10%
+        Elixir 3.07%
       </text>
     </g>
   </g></g>
